@@ -1,0 +1,94 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #141e30, #243b55);
+  padding: 15px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  color: white;
+}
+
+.navbar-logo .logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-icon {
+  font-size: 30px;
+  margin-right: 8px;
+}
+
+.logo-text {
+  font-size: 26px;
+  font-weight: bold;
+  color: #00d4ff;
+  letter-spacing: 1px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover {
+  color: #00d4ff;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.user-icon {
+  margin-right: 5px;
+}
+
+.username {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.login-btn,
+.signup-btn,
+.logout-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: #00d4ff;
+  color: black !important;
+}
+
+.signup-btn {
+  background: #28a745;
+  color: white !important;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  color: white;
+}
+
+.login-btn:hover,
+.signup-btn:hover,
+.logout-btn:hover {
+  transform: scale(1.05);
+}

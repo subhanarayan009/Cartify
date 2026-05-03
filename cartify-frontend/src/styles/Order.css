@@ -1,0 +1,108 @@
+/* Orders Page Premium Styling */
+
+.orders-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.orders-container h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 40px;
+  color: #38bdf8;
+  text-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+}
+
+.orders-container p {
+  text-align: center;
+  font-size: 18px;
+}
+
+/* Order Card */
+.order-card {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.35);
+}
+
+.order-card h3 {
+  font-size: 26px;
+  color: #facc15;
+  margin-bottom: 10px;
+}
+
+.order-card > p {
+  text-align: left;
+  font-size: 17px;
+  margin: 6px 0;
+  color: #e2e8f0;
+}
+
+/* Order Items Section */
+.order-items {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.order-items h4 {
+  font-size: 22px;
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+/* Individual Item */
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  transition: background 0.3s ease;
+}
+
+.order-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.order-item p {
+  margin: 0;
+  font-size: 16px;
+  color: #f8fafc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-container h1 {
+    font-size: 32px;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .order-card h3 {
+    font-size: 22px;
+  }
+}
